@@ -21,7 +21,7 @@ If you have any questions of further ideas for the workshop - feel free to file 
 ---- 
 
 ### Proposed Agenda 
-(Note: All times EST) 
+(Note: All times EDT - for a handy time conversion based on your location see [here](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Workshop%2C+Part+1%3A+Conceptual+Models+in+Sociotechnical+Systems&iso=20201022T13&p1=263)) 
 
 | Date         	| Time        	| Title   	| Presenter            	| Discussant  	| Links 	|
 |--------------	|-------------	|---------	|----------------------	|-------------	|-------	|
