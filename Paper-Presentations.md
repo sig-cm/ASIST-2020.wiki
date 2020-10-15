@@ -21,6 +21,7 @@ If you have any questions of further ideas for the workshop - feel free to file 
 ---- 
 
 ### Proposed Agenda 
+(Note: All times EST) 
 
 | Date         	| Time        	| Title   	| Presenter            	| Discussant  	| Links 	|
 |--------------	|-------------	|---------	|----------------------	|-------------	|-------	|
