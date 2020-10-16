@@ -23,20 +23,20 @@ If you have any questions of further ideas for the workshop - feel free to file 
 ### Proposed Agenda 
 (Note: All times EDT - for a handy time conversion based on your location see [here](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Workshop%2C+Part+1%3A+Conceptual+Models+in+Sociotechnical+Systems&iso=20201022T13&p1=263)) 
 
-| Date         	| Time        	| Title   	| Presenter            	| Discussant  	| Links 	|
-|--------------	|-------------	|---------	|----------------------	|-------------	|-------	|
-| October 22nd 	| 1:00 - 1:10 	| Welcome 	| Weber                	|             	|       	|
-|              	| 1:10 - 1:55 	|         	| Tennis               	| Thomer      	|       	|
-|              	| 1:55 - 2:40 	|         	| Hodges               	| Weber       	|       	|
-|              	| 2:40 - 3:25 	|         	| Halpin               	| Organisciak 	|       	|
-|              	| 3:25 - 3:45 	|         	| Rajan                	| Fenlon      	|       	|
-|              	| 3:45 - 4:05 	|         	| Bennett and Peterson 	| Fenlon      	|       	|
-|              	| 4:05 - 5:00 	| Keynote 	| Acker                	| Thomer      	|       	|
-| October 23rd 	| 1:00 - 1:10 	| Welcome 	| Weber                	|             	|       	|
-|              	| 1:10 - 1:55 	|         	| Wickett              	| Fenlon      	|       	|
-|              	| 1:55 - 2:40 	|         	| Hoffman              	| Thomer      	|       	|
-|              	| 2:40 - 3:25 	|         	| Schneider            	| Organisciak 	|       	|
-|              	| 3:25 - 3:45 	|         	| Chan                 	| Weber       	|       	|
-|              	| 3:45 - 4:05 	|         	| Cragin               	| Weber       	|       	|
-|              	| 4:05 - 5:00 	| Keynote 	| Shaw                 	| Organisciak 	|       	|
+| Date 	| Time 	| Title (abstracts) 	| Presenter 	| Discussant 	| Slides 	|
+|-	|-	|-	|-	|-	|-	|
+| October 22nd 	| 1:00 - 1:10 	| Welcome 	| Weber 	|  	|  	|
+|  	| 1:10 - 1:55 	| [Conceptual Structuration of Census Data](https://github.com/sig-cm/ASIST-2020/raw/master/Submissions/Tennis2020b.docx) 	| Tennis  	| Thomer 	|  	|
+|  	| 1:55 - 2:40 	| [Towards a Conceptual Model of Layered Temporality](https://raw.githubusercontent.com/sig-cm/ASIST-2020/master/Submissions/hodges%20asist%20sigcm%20submission%2010-1-2020.pdf) 	| Hodges 	| Weber 	|  	|
+|  	| 2:40 - 3:25 	| [The Fate of Three Billion Friends](https://github.com/sig-cm/ASIST-2020/raw/master/Submissions/Halpin%20-%20The%20Fate%20of%20Three%20Billion%20Friends.docx) 	| Halpin  	| Organisciak 	|  	|
+|  	| 3:25 - 3:45 	| [What and Where is Ambiguity in Categorization?](https://github.com/sig-cm/ASIST-2020/raw/master/Submissions/RajanL_SIGCM_Abstract_1020.docx) 	| Rajan 	| Fenlon 	|  	|
+|  	| 3:45 - 4:05 	| [Community Values in the Dublin Core Metadata Initiative](https://raw.githubusercontent.com/sig-cm/ASIST-2020/master/Submissions/BennettPeterson_SIGCMWorkshop.pdf) 	| Bennett and Peterson 	| Fenlon  	|  	|
+|  	| 4:05 - 5:00 	| Keynote 	| Acker 	| Thomer  	|  	|
+| October 23rd 	| 1:00 - 1:10 	| Welcome 	| Weber 	|  	|  	|
+|  	| 1:10 - 1:55 	| [he Basic Representation Model for Digital Preservation and Information Organization](https://raw.githubusercontent.com/sig-cm/ASIST-2020/master/Submissions/BRM_SIG-CM_ASIST2020.pdf) 	| Wickett 	| Fenlon 	|  	|
+|  	| 1:55 - 2:40 	| [Standardization, Semantic Violence,and Equifinal Closure in Semantic Interoperability Work](https://raw.githubusercontent.com/sig-cm/ASIST-2020/master/Submissions/Hoffman_2020_Recursive%20Ontologization%20(Extended%20Abstract%2C%20ASIS%26T%20SIG-CM).pdf) 	| Hoffman 	| Thomer 	|  	|
+|  	| 2:40 - 3:25 	| [Methods as an Organizing Structure for Science](https://github.com/sig-cm/ASIST-2020/raw/master/Submissions/SIG-CM-outline--2020-10-05.docx) 	| Schneider  	| Organisciak 	|  	|
+|  	| 3:25 - 3:45 	| [Formally representing uncertainty with scholarly claims](https://raw.githubusercontent.com/sig-cm/ASIST-2020/master/Submissions/ASIST2020_ConceptualModelingWorkshop_Formally-Representing-Interdisciplinary-Uncertainty-for-Synthesis.pdf) 	| Chan, Fenlon, and Lutters 	| Weber 	|  	|
+|  	| 3:45 - 4:05 	| [Conceptualizing academic storage for collaborative science production](https://raw.githubusercontent.com/sig-cm/ASIST-2020/master/Submissions/Cragin_Nunez_SIGCM_Abstract_2020.pdf) 	| Cragin and Nunez-Corrales 	| Weber 	|  	|
+|  	| 4:05 - 5:00 	| Keynote 	| Shaw 	| Organisciak 	|  	|
 
